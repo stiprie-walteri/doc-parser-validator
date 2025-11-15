@@ -1,0 +1,2332 @@
+{
+  "document_metadata": {
+    "organization": "JET SUPPORT",
+    "approval_number": "UK.145.01306",
+    "parsed_date": "2025-11-15"
+  },
+  "sections": [
+    {
+      "section_number": "1.1",
+      "title": "CORPORATE COMMITMENT BY THE ACCOUNTABLE MANAGER",
+      "legislation_codes": [
+        "145.A.30(a)",
+        "145.A.30(c)",
+        "145.A.30(e)",
+        "145.A.30(g)",
+        "145.A.70(a)",
+        "145.A.90(a)",
+        "AMC 145.A.30(a)",
+        "AMC 145.A.70(a)",
+        "GM 145.A.70(a)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.2",
+      "title": "QUALITY AND SAFETY POLICY",
+      "legislation_codes": [
+        "145.A.30(a)",
+        "145.A.65(a)",
+        "145.A.70(a)(2)",
+        "AMC 145.A.65(a)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.3",
+      "title": "MANAGEMENT PERSONNEL",
+      "legislation_codes": [
+        "145.A.30(c)",
+        "145.A.30(b)(1)",
+        "145.A.30(b)(2)",
+        "145.A.30(b)(3)",
+        "145.A.30(b)(4)",
+        "145.A.70(a)(3)",
+        "AMC 145.A.30(b)(1)",
+        "AMC 145.A.30(b)(2)",
+        "AMC 145.A.30(b)(7)",
+        "AMC 145.A.30(b)(8)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.3.1",
+      "title": "Maintenance Management Personnel",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.4",
+      "title": "DUTIES AND RESPONSIBILITIES OF THE MANAGEMENT PERSONNEL",
+      "legislation_codes": [
+        "145.A.30(c)",
+        "145.A.30(a)(1)",
+        "145.A.30(a)(2)",
+        "145.A.30(a)(3)",
+        "145.A.35(i)",
+        "145.A.65(a)",
+        "145.A.65(c)(2)",
+        "145.A.70(a)(1)",
+        "145.A.70(a)(2)",
+        "145.A.90(a)",
+        "AMC 145.A.30(a)",
+        "AMC 145.A.30(c)",
+        "AMC 145.A.30(b)(3)",
+        "AMC 145.A.30(b)(4)",
+        "AMC 145.A.30(b)(5)",
+        "AMC 145.A.30(b)(6)",
+        "AMC 145.A.35(a)(2)",
+        "AMC 145.A.45(d)",
+        "AMC 145.A.65(a)(2)",
+        "AMC 145.A.65(a)(4)",
+        "AMC 145.A.65(c)(2)",
+        "AMC 145.A.65(c)(4)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.4.1",
+      "title": "Accountable Manager",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.4.2",
+      "title": "Quality Manager",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.4.3",
+      "title": "Maintenance Manager",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.5",
+      "title": "MANAGEMENT ORGANISATION CHART",
+      "legislation_codes": [
+        "145.A.70(a)(5)",
+        "AMC 145.A.30(b)(2)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.6",
+      "title": "LIST OF CERTIFYING STAFF AND B1 AND B2 SUPPORT STAFF",
+      "legislation_codes": [
+        "145.A.30(g)",
+        "145.A.30(h)",
+        "145.A.35(j)",
+        "145.A.70(a)(6)",
+        "AMC 145.A.35(j)",
+        "GM 145.A.70(a)(3)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.6.1",
+      "title": "Certifying Staff List",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.6.2",
+      "title": "Contracted Certifying Staff",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.6.3",
+      "title": "Certifying Stamp Control",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.6.4",
+      "title": "Certifying Codes",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.7",
+      "title": "MANPOWER RESOURCES",
+      "legislation_codes": [
+        "145.A.70(a)",
+        "AMC 145.A.30(d)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.8",
+      "title": "GENERAL DISCRIPTION OF THE FACILITIES",
+      "legislation_codes": [
+        "145.A.25(a)",
+        "145.A.25(b)",
+        "145.A.25(d)",
+        "145.A.25(c)(1)",
+        "145.A.25(c)(2)",
+        "145.A.25(c)(3)",
+        "145.A.25(c)(4)",
+        "145.A.25(c)(5)",
+        "145.A.25(c)(6)",
+        "145.A.70(a)(8)",
+        "145.A.70(a)(15)",
+        "AMC 145.A.25(b)",
+        "AMC 145.A.25(a)(1)",
+        "AMC 145.A.25(a)(2)",
+        "AMC 145.A.25(a)(3)",
+        "AMC 145.A.25(a)(4)",
+        "AMC 145.A.25(d)(1)",
+        "AMC 145.A.25(d)(2)",
+        "AMC 145.A.25(d)(3)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.8.1",
+      "title": "Base / Line Maintenance Facilities",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.8.2",
+      "title": "Stansted – Base / Line Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.8.3",
+      "title": "Luton Airport – Line Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.8.4",
+      "title": "Temporary Line Maintenance Activity - Part 145.A.75 (c)",
+      "legislation_codes": [
+        "145.A.75(c)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.8.5",
+      "title": "Stansted Base / Line Plan",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.8.6",
+      "title": "Luton Line Plan",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.9",
+      "title": "SCOPE OF WORK",
+      "legislation_codes": [
+        "145.A.20",
+        "145.A.42(c)",
+        "145.A.75(a)",
+        "145.A.75(b)",
+        "145.A.75(c)",
+        "145.A.75(d)",
+        "145.A.75(e)",
+        "145.A.80",
+        "AMC 145.A.20",
+        "AMC 145.A.8"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.9.1",
+      "title": "Aircraft Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.9.2",
+      "title": "Engine Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.9.3",
+      "title": "Component Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.9.4",
+      "title": "Specialised Services",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.9.5",
+      "title": "Fabrication of Parts i.a.w. Part 145.A.42 (c)",
+      "legislation_codes": [
+        "145.A.42(c)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.10",
+      "title": "NOTIFICATION PROCEDURE TO THE AUTHORITY REGARDING CHANGES",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.10.1",
+      "title": "Notification",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.11",
+      "title": "EXPOSITION AMENDMENT PROCEDURES",
+      "legislation_codes": [
+        "145.A.70(b)",
+        "145.A.70(c)",
+        "145.A.70(a)(11)",
+        "145.A.8",
+        "GM 145.A.70(a)(6)",
+        "GM 145.A.70(a)(7)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "1.11.1",
+      "title": "Persons Responsible for Amending the Exposition",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.11.2",
+      "title": "Sources of Proposed Amendments within the Organisation",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.11.3",
+      "title": "Minor Amendments (Indirect Approval Process)",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.11.4",
+      "title": "Procedure for Control and Amendment of Capability List",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.11.5",
+      "title": "Procedure for Control and Amendment of Certifying Staff List",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "1.11.6",
+      "title": "Submission of Exposition Amendments to the CAA (Ref. SW2018/195)",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1",
+      "title": "SUPPLIER EVALUATION AND SUBCONTRACT CONTROL PROCEDURES",
+      "legislation_codes": [
+        "145.A.42(a)",
+        "145.A.70(a)(12)",
+        "145.A.70(a)(14)",
+        "145.A.70(a)(16)",
+        "145.A.75(b)",
+        "AMC 145.A.42(a)",
+        "AMC 145.A.75(b)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1.1",
+      "title": "Suppliers Company Policy",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1.2",
+      "title": "Subcontractors Company Policy",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1.3",
+      "title": "Monitoring of Suppliers and Subcontractors",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1.4",
+      "title": "Monitoring of the List of Suppliers and Subcontractors Versus Internal Authorization",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1.5",
+      "title": "Monitoring of the Related Suppliers and Subcontractor’s Files",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1.6",
+      "title": "Management",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.1.5",
+      "title": "Records of Suppliers and Subcontractor’s Information",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.2",
+      "title": "ACCEPTANCE",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.2.1",
+      "title": "Components / Materials Acceptance Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.2.2",
+      "title": "Incoming Inspection for Components / Materials",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.2.4",
+      "title": "Acceptance and Incoming Inspection of Components from Internal Sources",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.2.5",
+      "title": "Acceptance and Incoming Inspection of Internal Fabricated Parts in accordance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.2.6",
+      "title": "Components Removed Serviceable from Aircraft",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.2.7",
+      "title": "Procedure for Treatment of a Suspected Unapproved (Bogus) Part",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.3",
+      "title": "STORAGE, TAGGING AND RELEASE OF AIRCRAFT COMPONENTS AND",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.3.1",
+      "title": "Procedures for Maintaining Satisfactory Storage Conditions (including",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.3.2",
+      "title": "System and Procedure to Control Shelf Life / Life Limits and Modification",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.3.3",
+      "title": "Special Storage Requirements (condition and limitation)",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.3.4",
+      "title": "Tagging / Labelling System and Storage Areas",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.4",
+      "title": "ACCEPTANCE OF TOOLS AND EQUIPMENT",
+      "legislation_codes": [
+        "145.A.40(b)",
+        "145.A.40(a)(1)",
+        "145.A.40(a)(2)",
+        "145.A.40(a)(3)",
+        "145.A.70(a)(12)",
+        "AMC 145.A.40(a)",
+        "AMC 145.A.40(b)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.4.1",
+      "title": "Tools and Equipment Acceptance Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.4.2",
+      "title": "Incoming Inspection for Tools",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.4.3",
+      "title": "Procedure for the Use of Non-Manufacturer Recommended (i.e. alternate) Tools",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.4.4",
+      "title": "Monitoring of Tools Suppliers and Subcontractors",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5",
+      "title": "CALIBRATION OF TOOLS AND EQUIPMENT",
+      "legislation_codes": [
+        "145.A.40(b)",
+        "145.A.40(a)(1)",
+        "145.A.40(a)(2)",
+        "145.A.40(a)(3)",
+        "145.A.70(a)(12)",
+        "AMC 145.A.40(a)",
+        "AMC 145.A.40(b)(1)",
+        "AMC 145.A.40(b)(2)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5.1",
+      "title": "Inspection, Servicing and Calibration Programme/Equipment and Calibrated",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5.2",
+      "title": "Establishment of Inspection, Servicing and Calibration Time Periods and",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5.3",
+      "title": "Person / Department Responsible for the Calibration Programme",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5.4",
+      "title": "Identification of Servicing / Calibration Due Dates",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5.5",
+      "title": "Management of Personnel or Loaned Calibrated Tools",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5.6",
+      "title": "Calibration Deviation",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.5.7",
+      "title": "Ground Equipment",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.6",
+      "title": "USE OF TOOLING AND EQUIPMENT BY STAFF (INCLUDING ALTERNATE",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.6.1",
+      "title": "Distribution of Tools",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.6.2",
+      "title": "Determining Tool Serviceability Prior to Issue",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.6.3",
+      "title": "Training and Control of Personnel in the Use of Tools and Equipment",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.6.4",
+      "title": "Personal Instrument / Tool Control",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.6.5",
+      "title": "Loan Tool Control and Audit",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.6.6",
+      "title": "Control of Alternate Tools",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.7",
+      "title": "CLEANLINESS STANDARDS OF MAINTENANCE FACILITIES",
+      "legislation_codes": [
+        "145.A.48(a)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.7.1",
+      "title": "Organisation of the Cleaning of the Facilities",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8",
+      "title": "MAINTENANCE INSTRUCTIONS AND RELATIONSHIP TO AIRCRAFT/",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.1",
+      "title": "Control of Information",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.2",
+      "title": "Technical Information Amendment Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.3",
+      "title": "Company Technical Procedures / Instructions",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.4",
+      "title": "Maintenance Documentation",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.5",
+      "title": "Verification and Validation of New Procedures where Practicable",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.6",
+      "title": "Incorporation of Best Practice and Human Factors Principals",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.7",
+      "title": "Control of Customer Supplied Maintenance Data",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.8",
+      "title": "Incorporation of FTS Concepts on Maintenance Documentation",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.9",
+      "title": "Incorporation of CDCCL Concept",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.8.10",
+      "title": "Awareness of Technical Publications, Instructions and Service Information by",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.9",
+      "title": "REPAIR PROCEDURE",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.9.1",
+      "title": "Company Policy",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.9.2",
+      "title": "Control of Scope of Work",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.9.3",
+      "title": "Control System for the Fabrication of Parts, Processing and Inspection in",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10",
+      "title": "AIRCRAFT MAINTENANCE PROGRAMME COMPLIANCE",
+      "legislation_codes": [
+        "145.A.65(b)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10.1",
+      "title": "Maintenance Programme Variations",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10.2",
+      "title": "Corrosion Control Programme Reporting",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10.3",
+      "title": "Structurally Significant Items (SSI) Reporting",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10.4",
+      "title": "Reliabilty Reporting",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10.5",
+      "title": "Maintenance Preparation",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10.6",
+      "title": "Aircraft Maintenance Programme Certificate of Release to Service",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.11",
+      "title": "AIRWORTHINESS DIRECTIVE (AD) PROCEDURE",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.11.1",
+      "title": "Company Policy",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.11.2",
+      "title": "Checking and Enforcement of Aircraft and Equipment ADs on the Equipment",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.11.3",
+      "title": "Accomplishment of Aircraft or Equipment ADs",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.11.4",
+      "title": "Awareness of the Mandatory Character of the Associated Maintenance Data",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.11.5",
+      "title": "Identification of the Mandatory Requirements in the Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.12",
+      "title": "OPTIONAL MODIFICATION PROCEDURE",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.12.1",
+      "title": "Company Policy",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.12.2",
+      "title": "Control of the Scope of Work",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.12.3",
+      "title": "Control System for Fabrication of Parts Processing and Inspection in",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.12.4",
+      "title": "Control of the Fabrication, Inspection Assembly and Test of Fabricated Parts",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13",
+      "title": "MAINTENANCE DOCUMENTATION IN USE AND ITS COMPLETION",
+      "legislation_codes": [
+        "145.A.45(e)",
+        "145.A.55(a)",
+        "145.A.70(a)(12)",
+        "AMC 145.A.45(f)",
+        "AMC 145.A.45(c)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.1",
+      "title": "Assembly of Work Packages for Issue to Maintenance Activities",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.2",
+      "title": "List of Maintenance Documents that build up a Standard Work Package",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.3",
+      "title": "Work Sheets for Non Routine Tasks",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.4",
+      "title": "Work Sheet Completion and Maintenance Sign Off",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.5",
+      "title": "Assembly of Completed Work Packs for Certification",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.6",
+      "title": "Recording of Test Results and Dimensions",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.7",
+      "title": "Control and Use of Owner / Operator Supplied Work Cards / Work Sheets",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.13.8",
+      "title": "Error Capturing Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.14",
+      "title": "TECHNICAL RECORDS CONTROL",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.14.1",
+      "title": "System for Control, Storage and Retrieval",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.14.2",
+      "title": "Control of Access to Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.14.3",
+      "title": "Record Keeping System",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.14.4",
+      "title": "Lost or Destroyed Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.14.5",
+      "title": "Provision of Records to the Operator",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.14.6",
+      "title": "Retention of Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.15",
+      "title": "RECTIFICATION OF DEFECTS ARISING DURING BASE MAINTENANCE",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.15.1",
+      "title": "Base Maintenance Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.15.2",
+      "title": "Analysis of Defects and Rectification",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.15.3",
+      "title": "Notification Process (when necessary) to the Customer, Manufacturer and",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.15.4",
+      "title": "Report to the Operator / Approval of the Customer to launch the Rectification",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16",
+      "title": "RELEASE TO SERVICE PROCEDURE",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.1",
+      "title": "Company Procedures (CRS Statement)",
+      "legislation_codes": [
+        "145.A.30(g)",
+        "145.A.30(h)",
+        "145.A.30(i)",
+        "145.A.30(j)",
+        "145.A.35(a)",
+        "145.A.35(m)",
+        "145.A.50(a)",
+        "145.A.50(b)",
+        "145.A.50(d)",
+        "145.A.50(e)",
+        "145.A.50(f)",
+        "145.A.55(a)",
+        "145.A.55(b)",
+        "145.A.55(c)",
+        "145.A.70(a)(12)",
+        "145.A.75(e)",
+        "AMC 145.A.30(g)",
+        "AMC 145.A.30(h)",
+        "AMC 145.A.30(j)",
+        "AMC 145.A.30(e)(3)",
+        "AMC 145.A.35(a)",
+        "AMC 145.A.35(b)",
+        "AMC 145.A.35(e)",
+        "AMC 145.A.35(f)",
+        "AMC 145.A.35(g)",
+        "AMC 145.A.50(a)(1)",
+        "AMC 145.A.50(a)(2)",
+        "AMC 145.A.50(b)(1)",
+        "AMC 145.A.50(b)(2)",
+        "AMC 145.A.50(b)(3)",
+        "AMC 145.A.50(b)(4)",
+        "AMC 145.A.50(b)(5)",
+        "AMC 145.A.50(d)",
+        "AMC 145.A.50(e)(1)",
+        "AMC 145.A.50(e)(2)",
+        "AMC 145.A.50(e)(3)",
+        "AMC 145.A.50(f)(1)",
+        "AMC 145.A.50(f)(2)",
+        "AMC 145.A.55(c)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.2",
+      "title": "Issue of Certificate of Release to Service after Base Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.3",
+      "title": "Issue of Certificate of Release to Service after Line Maintenance",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.4",
+      "title": "Issue of Certificate of Release to Service after Defect Rectification (Base / Line)",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.5",
+      "title": "Issue of Certificate Release to Service with Incomplete Work",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.6",
+      "title": "Sign Off after Maintenance Task Completion",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.7",
+      "title": "Cross Reference to Work Packs",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.8",
+      "title": "Issue of EASA Form 1",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.9",
+      "title": "Release of Components Removed Serviceable from Aircraft",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.10",
+      "title": "Issue of a One-Off Certification Authorisation Certificate of Release to Service",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.16.11",
+      "title": "Certification Authorisation",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.17",
+      "title": "RECORDS FOR THE OPERATOR",
+      "legislation_codes": [
+        "145.A.55(b)",
+        "145.A.70(a)(12)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.17.1",
+      "title": "Contracted Record Keeping for Operators",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.17.2",
+      "title": "Arrangements for Processing and Retention of Operators’ Maintenance Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18",
+      "title": "REPORTING OF DEFECTS TO CAA / OPERATOR / MANUFACTURER",
+      "legislation_codes": [
+        "145.A.48(c)",
+        "145.A.48(a)",
+        "145.A.60(a)",
+        "145.A.60(b)",
+        "145.A.60(c)",
+        "145.A.60(d)",
+        "145.A.60(e)",
+        "145.A.70(a)(1)",
+        "AMC 145.A.50(a)",
+        "AMC 145.A.60(b)",
+        "GM 145.A.60(a)",
+        "GM 145.A.60(c)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.1",
+      "title": "Mandatory Occurrence Reporting Regulatory Basis",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.2",
+      "title": "Occurrences Related to Technical Conditions, Maintenance and Repair of the",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.3",
+      "title": "Mandatory Reporting Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.4",
+      "title": "Voluntary Reporting System (VOR)",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.5",
+      "title": "Independence of Occurrence Processing",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.6",
+      "title": "Occurrence Database",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.7",
+      "title": "Process Diagram",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.8",
+      "title": "Safety Occurrence Report Form",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.9",
+      "title": "Internal Occurrence Reporting",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.10",
+      "title": "Description of Process to Report Occurrences",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.11",
+      "title": "Description of Process to Investigate Internal Occurrences",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.12",
+      "title": "Description of Process to Record Occurrences",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.13",
+      "title": "The Analysis of Occurrence Data",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.14",
+      "title": "Management Actions in Response to Occurrence Findings",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.18.15",
+      "title": "Feedback to Staff",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.19",
+      "title": "RETURN OF DEFECTIVE AIRCRAFT COMPONENTS TO STORE",
+      "legislation_codes": [
+        "145.A.40",
+        "145.A.42(d)",
+        "145.A.70(a)(12)",
+        "AMC 145.A.42(d)(1)",
+        "AMC 145.A.42(d)(2)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.19.1",
+      "title": "Labelling and Identification of Defective Components",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.19.2",
+      "title": "Handling and Movement of Components",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.19.3",
+      "title": "Storage of Defective Components",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.19.4",
+      "title": "Components “On Hold”",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.20",
+      "title": "DEFECTIVE COMPONENTS TO OUTSIDE CONTRACTORS",
+      "legislation_codes": [
+        "145.A.40",
+        "145.A.42",
+        "145.A.70(a)(12)",
+        "145.A.70(a)(14)",
+        "145.A.70(a)(16)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.20.1",
+      "title": "Despatch of Components for Repair/Overhaul/Calibration",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.10.2",
+      "title": "Identification of Required Work",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.20.3",
+      "title": "Control of Despatch, Location and Return",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.20.4",
+      "title": "Return of Unserviceable Loan Parts",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.20.5",
+      "title": "Management of the Packaging and Special Transportation Conditions",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.21",
+      "title": "CONTROL OF COMPUTER MAINTENANCE RECORDS SYSTEM",
+      "legislation_codes": [
+        "145.A.45",
+        "145.A.55(c)(2)",
+        "AMC 145.A.45(g)(3)",
+        "AMC 145.A.50(b)(5)",
+        "AMC 145.A.55(a)(4)",
+        "AMC 145.A.55(a)(6)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.21.1",
+      "title": "Information Retrieval",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.2",
+      "title": "Backup Systems",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.3",
+      "title": "Security and Safeguards to Unauthorized Access",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.21",
+      "title": "CONTROL OF MAN – HOURS PLANNING VERSUS SCHEDULED",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.1",
+      "title": "Management System of Organization Planning Versus Time Available",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.2",
+      "title": "Type of Planning",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.3",
+      "title": "Types of Factors Taken into Account in the Planning",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.4",
+      "title": "Planning Revision Process",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.5",
+      "title": "Organisation of Shifts",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.22.6",
+      "title": "Notification to the Accountable Manager of Deviations Exceeding 25% Between",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.23",
+      "title": "CONTROL OF CRITICAL TASKS",
+      "legislation_codes": [
+        "145.A.48(c)",
+        "145.A.65(b)(3)",
+        "145.A.70(b)",
+        "145.A.70(a)(12)",
+        "AMC 145.A.65(b)(3)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.23.1",
+      "title": "Critical Task Procedure and Control",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.23.2",
+      "title": "Critical Task List",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.23.3",
+      "title": "Independent Inspection Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24",
+      "title": "REFERENCE TO SPECIFIC MAINTENANCE PROCEDURES",
+      "legislation_codes": [
+        "145.A.70(a)(12)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.1",
+      "title": "Work Away from Base Including Occasional Line Maintenance as per 145.A.75",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.2",
+      "title": "Engine Run Up",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.3",
+      "title": "Aircraft Pressure Run",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.4",
+      "title": "Aircraft Towing",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.5",
+      "title": "Aircraft Taxying",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.6",
+      "title": "Technical Wash",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.7",
+      "title": "Control / Supervision of De-Icing Systems",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.8",
+      "title": "Handling and Control of Waste Materials",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.9",
+      "title": "Scrapping of Parts",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.24.10",
+      "title": "Reduced Vertical Separation Minimum (RVSM) Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.25",
+      "title": "PROCEDURES TO DETECT AND RECTIFY MAINTENANCE ERRORS",
+      "legislation_codes": [
+        "145.A.48(b)",
+        "145.A.48(c)",
+        "145.A.60(a)",
+        "145.A.60(b)",
+        "145.A.60(c)",
+        "145.A.60(d)",
+        "145.A.65(b)(3)",
+        "AMC 145.A.60(b)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.25.1",
+      "title": "Aims and Objectives of Error Management System",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.25.2",
+      "title": "Description of Process to Report Occurrences",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.25.3",
+      "title": "Description of Process to Investigate Occurrences",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.25.6",
+      "title": "Management Actions in Response to Occurrence Findings",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.25.7",
+      "title": "Feedback to Staff",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.25.8",
+      "title": "Sharing Information from Investigations",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.26",
+      "title": "SHIFT / TASK HANDOVER PROCEDURES",
+      "legislation_codes": [
+        "145.A.47(c)",
+        "145.A.70(a)(12)",
+        "AMC 145.A.47(c)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "2.26.1",
+      "title": "Shift Structure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.26.2",
+      "title": "Handover Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.27",
+      "title": "PROCEDURE FOR THE NOTIFICATION OF MAINTENANCE DATA",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.27.1",
+      "title": "Definition of Maintenance Data Ambiguities",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.27.2",
+      "title": "Method of Internal Reporting of Maintenance Data Ambiguities",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.27.3",
+      "title": "Method of External Reporting of Maintenance Data Ambiguities to the Authors of",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.27.4",
+      "title": "Feedback to Staff and Implementation of TC Holder / Manufacturer Corrections",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.27.5",
+      "title": "Impact of the Data Ambiguity on the On Going Maintenance Task",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.28",
+      "title": "PRODUCTION PLANNING PROCEDURES",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.28.1",
+      "title": "Establishment of a Clear Work Order of Contract",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.28.2",
+      "title": "Procedure for Establishing All Necessary Resources are Available Before",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.28.3",
+      "title": "Procedures for Organizing Maintenance Personnel and Providing all Necessary",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.28.4",
+      "title": "Consideration of Human Performance Limitations",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "2.28.5",
+      "title": "Planning of Critical Tasks",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.1",
+      "title": "QUALITY AUDIT OF ORGANISATION PROCEDURES",
+      "legislation_codes": [
+        "145.A.65(a)",
+        "145.A.65(c)(1)",
+        "145.A.65(c)(2)",
+        "AMC 145.A.65(c)(1)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.1.1",
+      "title": "Definition of the Quality System",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.1.2",
+      "title": "Company Audit Policy Including Compliance Audit",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.1.3",
+      "title": "Annual Review of Maintenance Procedures",
+      "legislation_codes": [
+        "145.A.65(a)",
+        "145.A.65(c)(1)",
+        "145.A.65(c)(2)",
+        "AMC 145.A.65(c)(1)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.1.4",
+      "title": "Audit Programme",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.1.5",
+      "title": "Quality Audit Reports Retention",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.2",
+      "title": "QUALITY AUDIT OF AIRCRAFT (and/or equipment)",
+      "legislation_codes": [
+        "145.A.65(c)(1)",
+        "145.A.65(c)(2)",
+        "AMC 145.A.65(c)(1)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.2.1",
+      "title": "Company Audit Policy",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.2.2",
+      "title": "Audit Programme",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.2.3",
+      "title": "Auditing Method",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.2.4",
+      "title": "Records of Quality Audit Reports Retention",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.3",
+      "title": "QUALITY AUDIT CORRECTIVE ACTION PROCEDURE",
+      "legislation_codes": [
+        "145.A.65(c)(2)",
+        "AMC 145.A.65(c)(2)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.3.1",
+      "title": "Description of the Quality Audit Report Feedback System",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.3.2",
+      "title": "Corrective Action and Timescale",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.2.3",
+      "title": "Quality Audit and Feedback Records Retention",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.2.4",
+      "title": "Review of the Quality System Overall Results",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4",
+      "title": "CERTIFYING STAFF AND B1/B2 SUPPORT STAFF QUALIFICATION",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.1",
+      "title": "Issue of Authorisations",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.2",
+      "title": "Categories",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.3",
+      "title": "Line Maintenance Certifying Mechanic",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.4",
+      "title": "Line Maintenance Certifying Technician and Base Maintenance B1/B2 Support",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.5",
+      "title": "Base Maintenance Certifying Technician",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.6",
+      "title": "Validity of Authorizations",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.7",
+      "title": "Training",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.4.8",
+      "title": "One-Off Certification Authorization",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.5",
+      "title": "CERTIFYING STAFF and B1 AND B2 SUPPORT STAFF RECORDS",
+      "legislation_codes": [
+        "145.A.35(j)",
+        "145.A.35(k)",
+        "145.A.35(l)",
+        "145.A.70(a)",
+        "AMC 145.A.35(j)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.5.1",
+      "title": "List of Certifying Staff and B12/B2 Support Staff",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.5.2",
+      "title": "Constitution of Certifying Staff Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.5.3",
+      "title": "Management of Certifying Staff Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.5.4",
+      "title": "Retention of Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.5.5",
+      "title": "Format of Authorization Document and Authorisation Codes",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.5.6",
+      "title": "Control of Certifying Staff Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.6",
+      "title": "QUALITY AUDIT PERSONNEL",
+      "legislation_codes": [
+        "145.A.30(e)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.6.1",
+      "title": "Nominated Personnel",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.6.2",
+      "title": "Required Experience, Training and Competence of Quality Audit Personnel",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.6.3",
+      "title": "Examination, Test and Assessment Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.6.4",
+      "title": "Independence of Quality Audit Personnel other than Quality Department",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.6.5",
+      "title": "Retention of Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.7",
+      "title": "QUALIFYING INSPECTORS",
+      "legislation_codes": [
+        "AMC 145.A.30(e)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.8",
+      "title": "QUALIFYING MECHANICS",
+      "legislation_codes": [
+        "145.A.30(e)",
+        "145.A.30(g)",
+        "145.A.35(a)",
+        "145.A.35(m)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.8.1",
+      "title": "Required Experience, Training and Competence Requirements",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.8.2",
+      "title": "Examination, Test and Assessment Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.8.3",
+      "title": "Continuation Training Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.8.4",
+      "title": "Retention of Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.9",
+      "title": "AIRCRAFT OR AIRCRAFT COMPONENT MAINTENANCE TASKS",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.9.1",
+      "title": "System for Control and Processing with the CAA",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.10",
+      "title": "CONCESSION CONTROL FOR DEVIATION FROM THE ORGANIZATION",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.10.1",
+      "title": "Deviation Criteria",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.10.2",
+      "title": "Concession Management Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.10.3",
+      "title": "System of Approval and Control of Concession",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.11",
+      "title": "QUALIFICATION PROCEDURE FOR SPECIALISED ACTIVITIES SUCH AS",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12",
+      "title": "CONTROL",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.1",
+      "title": "Source of Work",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.2",
+      "title": "System for Control of Material, Working Instructions and Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.3",
+      "title": "System for Control of Documentation such as Drawings, Modification, Repair",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.4",
+      "title": "Management of the Progress of Work",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.5",
+      "title": "Certification Procedure for Work Performed by Outside Working Teams",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.6",
+      "title": "Environmental Conditions",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.7",
+      "title": "Final Certification",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.12.8",
+      "title": "Training on Internal Procedures to External Staff",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.13",
+      "title": "HUMAN FACTORS TRAINING PROCEDURE",
+      "legislation_codes": [
+        "145.A.30(e)",
+        "145.A.35(d)",
+        "145.A.65(b)",
+        "AMC 145.A.30(e)(6)",
+        "AMC 145.A.30(e)(8)",
+        "AMC 145.A.30(e)(9)",
+        "AMC 145.A.30(e)(10)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.13.1",
+      "title": "Aims and Objectives",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.13.2",
+      "title": "Categories of Staff to be Trained",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.13.3",
+      "title": "Training Methods and Syllabus",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.13.4",
+      "title": "Validation of the Training Courses",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.13.5",
+      "title": "Requirements for Trainers",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.13.6",
+      "title": "Training Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.14",
+      "title": "COMPETENCE ASSESSMENT OF PERSONNEL",
+      "legislation_codes": [
+        "145.A.30(e)",
+        "AMC 145.A.30(e)(2)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.14.1",
+      "title": "Personnel to be Assessed in Accordance with Part 145.A.30 (e)",
+      "legislation_codes": [
+        "145.A.30(e)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "3.14.2",
+      "title": "Assessment Procedure",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.14.3",
+      "title": "Assessment Records",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15",
+      "title": "ON THE JOB TRAINING",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15.1",
+      "title": "On The Job training (OJT)",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15.2",
+      "title": "OJT Supervisor/Assessor Responsibilities",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15.3",
+      "title": "OJT Supervisor/Assessor Qualifications",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15.4",
+      "title": "OTJ Training Content and Assessment",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15.5",
+      "title": "OJT Log Book",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15.6",
+      "title": "Certificate of Completion",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "3.15.7",
+      "title": "Submission of OJT Data to CAA",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "4.1",
+      "title": "CONTRACTED OPERATORS",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "4.1.1",
+      "title": "List of Contracted Operators",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "4.2",
+      "title": "OPERATOR PROCEDURES AND PAPERWORK",
+      "legislation_codes": [
+        "145.A.70(a)",
+        "145.A.70(d)",
+        "145.A.70(e)",
+        "AMC 145.A.45(d)",
+        "AMC 145.A.45(e)"
+      ],
+      "subsections": []
+    },
+    {
+      "section_number": "4.2.1",
+      "title": "General",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "4.2.2",
+      "title": "Operator CDCCL Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "4.2.3",
+      "title": "Operator ETOPS Procedures",
+      "legislation_codes": [],
+      "subsections": []
+    },
+    {
+      "section_number": "4.3",
+      "title": "OPERATOR RECORDS COMPLETION",
+      "legislation_codes": [
+        "145.A.55(a)(13)"
+      ],
+      "subsections": []
+    }
+  ],
+  "all_found_codes": [
+    "145.A.20",
+    "145.A.25(a)",
+    "145.A.25(b)",
+    "145.A.25(c)(1)",
+    "145.A.25(c)(2)",
+    "145.A.25(c)(3)",
+    "145.A.25(c)(4)",
+    "145.A.25(c)(5)",
+    "145.A.25(c)(6)",
+    "145.A.25(d)",
+    "145.A.30(a)",
+    "145.A.30(a)(1)",
+    "145.A.30(a)(2)",
+    "145.A.30(a)(3)",
+    "145.A.30(b)(1)",
+    "145.A.30(b)(2)",
+    "145.A.30(b)(3)",
+    "145.A.30(b)(4)",
+    "145.A.30(c)",
+    "145.A.30(e)",
+    "145.A.30(g)",
+    "145.A.30(h)",
+    "145.A.30(i)",
+    "145.A.30(j)",
+    "145.A.35(a)",
+    "145.A.35(d)",
+    "145.A.35(i)",
+    "145.A.35(j)",
+    "145.A.35(k)",
+    "145.A.35(l)",
+    "145.A.35(m)",
+    "145.A.40",
+    "145.A.40(a)(1)",
+    "145.A.40(a)(2)",
+    "145.A.40(a)(3)",
+    "145.A.40(b)",
+    "145.A.42",
+    "145.A.42(a)",
+    "145.A.42(c)",
+    "145.A.42(d)",
+    "145.A.45",
+    "145.A.45(e)",
+    "145.A.47(c)",
+    "145.A.48(a)",
+    "145.A.48(b)",
+    "145.A.48(c)",
+    "145.A.50(a)",
+    "145.A.50(b)",
+    "145.A.50(d)",
+    "145.A.50(e)",
+    "145.A.50(f)",
+    "145.A.55(a)",
+    "145.A.55(a)(13)",
+    "145.A.55(b)",
+    "145.A.55(c)",
+    "145.A.55(c)(2)",
+    "145.A.60(a)",
+    "145.A.60(b)",
+    "145.A.60(c)",
+    "145.A.60(d)",
+    "145.A.60(e)",
+    "145.A.65(a)",
+    "145.A.65(b)",
+    "145.A.65(b)(3)",
+    "145.A.65(c)(1)",
+    "145.A.65(c)(2)",
+    "145.A.70(a)",
+    "145.A.70(a)(1)",
+    "145.A.70(a)(11)",
+    "145.A.70(a)(12)",
+    "145.A.70(a)(14)",
+    "145.A.70(a)(15)",
+    "145.A.70(a)(16)",
+    "145.A.70(a)(2)",
+    "145.A.70(a)(3)",
+    "145.A.70(a)(5)",
+    "145.A.70(a)(6)",
+    "145.A.70(a)(8)",
+    "145.A.70(b)",
+    "145.A.70(c)",
+    "145.A.70(d)",
+    "145.A.70(e)",
+    "145.A.75(a)",
+    "145.A.75(b)",
+    "145.A.75(c)",
+    "145.A.75(d)",
+    "145.A.75(e)",
+    "145.A.8",
+    "145.A.80",
+    "145.A.90(a)",
+    "AMC 145.A.20",
+    "AMC 145.A.25(a)(1)",
+    "AMC 145.A.25(a)(2)",
+    "AMC 145.A.25(a)(3)",
+    "AMC 145.A.25(a)(4)",
+    "AMC 145.A.25(b)",
+    "AMC 145.A.25(d)(1)",
+    "AMC 145.A.25(d)(2)",
+    "AMC 145.A.25(d)(3)",
+    "AMC 145.A.30(a)",
+    "AMC 145.A.30(b)(1)",
+    "AMC 145.A.30(b)(2)",
+    "AMC 145.A.30(b)(3)",
+    "AMC 145.A.30(b)(4)",
+    "AMC 145.A.30(b)(5)",
+    "AMC 145.A.30(b)(6)",
+    "AMC 145.A.30(b)(7)",
+    "AMC 145.A.30(b)(8)",
+    "AMC 145.A.30(c)",
+    "AMC 145.A.30(d)",
+    "AMC 145.A.30(e)",
+    "AMC 145.A.30(e)(10)",
+    "AMC 145.A.30(e)(2)",
+    "AMC 145.A.30(e)(3)",
+    "AMC 145.A.30(e)(6)",
+    "AMC 145.A.30(e)(8)",
+    "AMC 145.A.30(e)(9)",
+    "AMC 145.A.30(g)",
+    "AMC 145.A.30(h)",
+    "AMC 145.A.30(j)",
+    "AMC 145.A.35(a)",
+    "AMC 145.A.35(a)(2)",
+    "AMC 145.A.35(b)",
+    "AMC 145.A.35(e)",
+    "AMC 145.A.35(f)",
+    "AMC 145.A.35(g)",
+    "AMC 145.A.35(j)",
+    "AMC 145.A.40(a)",
+    "AMC 145.A.40(b)",
+    "AMC 145.A.40(b)(1)",
+    "AMC 145.A.40(b)(2)",
+    "AMC 145.A.42(a)",
+    "AMC 145.A.42(d)(1)",
+    "AMC 145.A.42(d)(2)",
+    "AMC 145.A.45(c)",
+    "AMC 145.A.45(d)",
+    "AMC 145.A.45(e)",
+    "AMC 145.A.45(f)",
+    "AMC 145.A.45(g)(3)",
+    "AMC 145.A.47(c)",
+    "AMC 145.A.50(a)",
+    "AMC 145.A.50(a)(1)",
+    "AMC 145.A.50(a)(2)",
+    "AMC 145.A.50(b)(1)",
+    "AMC 145.A.50(b)(2)",
+    "AMC 145.A.50(b)(3)",
+    "AMC 145.A.50(b)(4)",
+    "AMC 145.A.50(b)(5)",
+    "AMC 145.A.50(d)",
+    "AMC 145.A.50(e)(1)",
+    "AMC 145.A.50(e)(2)",
+    "AMC 145.A.50(e)(3)",
+    "AMC 145.A.50(f)(1)",
+    "AMC 145.A.50(f)(2)",
+    "AMC 145.A.55(a)(4)",
+    "AMC 145.A.55(a)(6)",
+    "AMC 145.A.55(c)",
+    "AMC 145.A.60(b)",
+    "AMC 145.A.65(a)",
+    "AMC 145.A.65(a)(2)",
+    "AMC 145.A.65(a)(4)",
+    "AMC 145.A.65(b)(3)",
+    "AMC 145.A.65(c)(1)",
+    "AMC 145.A.65(c)(2)",
+    "AMC 145.A.65(c)(4)",
+    "AMC 145.A.70(a)",
+    "AMC 145.A.75(b)",
+    "AMC 145.A.8",
+    "GM 145.A.60(a)",
+    "GM 145.A.60(c)",
+    "GM 145.A.70(a)",
+    "GM 145.A.70(a)(3)",
+    "GM 145.A.70(a)(6)",
+    "GM 145.A.70(a)(7)"
+  ],
+  "statistics": {
+    "total_sections": 309,
+    "sections_with_codes": 41,
+    "total_unique_codes": 174
+  }
+}
