@@ -170,7 +170,7 @@ class LegislationCodeParser:
             content = f.read()
         
         lines = content.split('\n')
-        sections = []
+        all_sections = []  # Flat list of all sections first
         all_found_codes = set()
         
         i = 0
@@ -195,6 +195,7 @@ class LegislationCodeParser:
                 
                 # Look ahead for italic legislation codes in next few lines
                 legislation_codes = []
+                text_start_idx = i + 1
                 i += 1
                 
                 # Skip empty lines and look for italic legislation text
@@ -223,11 +224,41 @@ class LegislationCodeParser:
                             # Extract codes from the full legislation text
                             codes = self.extract_codes_from_text(full_legislation_text)
                             legislation_codes.extend(codes)
+                            text_start_idx = check_idx
                             break
                         
                         # If we hit non-empty, non-italic text, stop looking
                         if not next_line.startswith('_'):
+                            text_start_idx = i + offset
                             break
+                
+                # Extract section text (until next section or end)
+                section_text_lines = []
+                text_idx = text_start_idx
+                while text_idx < len(lines):
+                    text_line = lines[text_idx].strip()
+                    
+                    # Stop if we hit another section header
+                    if re.match(r'\*\*(\d+\.\d+(?:\.\d+)?)\*\*\s+\*\*(.*?)\*\*', text_line) or \
+                       re.match(r'\*\*(\d+\.\d+(?:\.\d+)?)\s+(.*?)\*\*', text_line):
+                        break
+                    
+                    # Stop if we hit a table or other structural element
+                    if text_line.startswith('|') and len(section_text_lines) > 0:
+                        break
+                    
+                    # Add non-empty lines
+                    if text_line and not text_line.startswith('|'):
+                        section_text_lines.append(text_line)
+                    
+                    text_idx += 1
+                    
+                    # Limit text collection to reasonable amount
+                    if len(section_text_lines) > 50:
+                        break
+                
+                # Join text lines
+                section_text = ' '.join(section_text_lines)
                 
                 # Combine codes from title and italic text
                 all_codes = title_codes + legislation_codes
@@ -240,12 +271,15 @@ class LegislationCodeParser:
                     "section_number": section_number,
                     "title": title,
                     "legislation_codes": all_codes,
-                    "subsections": []
+                    "text": section_text
                 }
                 
-                sections.append(section_data)
+                all_sections.append(section_data)
             
             i += 1
+        
+        # Now organize sections into hierarchy (nest subsections)
+        sections = self._nest_subsections(all_sections)
         
         # Create the output structure
         result = {
@@ -262,6 +296,53 @@ class LegislationCodeParser:
                 "total_unique_codes": len(all_found_codes)
             }
         }
+        
+        return result
+    
+    def _nest_subsections(self, flat_sections: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """
+        Nest subsections under their parent sections.
+        
+        For example:
+        - 1.3.1 should be nested under 1.3
+        - 1.4.1, 1.4.2 should be nested under 1.4
+        
+        Args:
+            flat_sections: Flat list of all sections
+            
+        Returns:
+            Hierarchical list with subsections nested
+        """
+        result = []
+        
+        for section in flat_sections:
+            section_num = section["section_number"]
+            parts = section_num.split('.')
+            
+            # Check if this is a subsection (has 3 or more parts, e.g., 1.3.1)
+            if len(parts) >= 3:
+                # Find parent section (e.g., 1.3 for 1.3.1)
+                parent_num = '.'.join(parts[:2])
+                
+                # Find the parent in result list
+                parent_found = False
+                for parent in result:
+                    if parent["section_number"] == parent_num:
+                        # Add this as a subsection
+                        if "subsections" not in parent:
+                            parent["subsections"] = []
+                        parent["subsections"].append(section)
+                        parent_found = True
+                        break
+                
+                # If parent not found, add as top-level section
+                if not parent_found:
+                    section["subsections"] = []
+                    result.append(section)
+            else:
+                # This is a top-level section
+                section["subsections"] = []
+                result.append(section)
         
         return result
     
